@@ -22,7 +22,7 @@ Popular libraries (Intro.js, Shepherd) are good, but for these apps they did not
   `require-trusted-types-for 'script'`. This module never touches `innerHTML`, builds every node with
   `createElement`/`textContent`, and injects its styles through `adoptedStyleSheets` (with a `<style>` fallback).
 - **One file, no build step** — a plain script that sets `window.Обиколка`; works in Vite (`import "./obikolka.js"`)
-  and in a classic `<script>` tag. ~260 lines.
+  and in a classic `<script>` tag. ~210 lines.
 
 ## Features
 
