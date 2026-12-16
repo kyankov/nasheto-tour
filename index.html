@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'">
+<title>nasheto-tour — demo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="bar">
+  <span class="brand">Pocket&nbsp;Notes</span>
+  <input id="search" type="search" placeholder="Search notes…" aria-label="Search notes">
+  <button id="tour" class="round" type="button" aria-label="Tour — what does what">i</button>
+</header>
+<main>
+  <section id="today" class="card"><h2>Today</h2><p>3 notes · 1 reminder due at 18:00</p></section>
+  <section id="notes" class="card"><h2>Notes</h2><ul><li>Buy bread</li><li>Call the bank</li><li>Renew the vignette</li></ul></section>
+  <section id="archive" class="card" hidden><h2>Archive</h2><p>Older notes live here.</p></section>
+</main>
+<nav class="tabs" aria-label="Sections">
+  <button type="button" data-tab="today" aria-current="page">Today</button>
+  <button type="button" data-tab="archive" id="tab-archive">Archive</button>
+  <button type="button" data-tab="settings">Settings</button>
+</nav>
+<p class="note">This is a demo of <a href="https://github.com/kyankov/nasheto-tour">nasheto-tour</a>. The page runs under a strict CSP with Trusted Types enforced — the tour still works.
+  <button id="reset" type="button">Show the first-visit prompt again</button></p>
+<script src="obikolka.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
