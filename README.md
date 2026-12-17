@@ -9,6 +9,25 @@ On first visit it asks once — *“Want a quick tour?”* — and afterwards li
 It runs in production in five apps of [Nasheto Studio](https://nasheto.app) — *Bulgaria in your pocket*, Lotos,
 Knizhovnik and others — on phones (Android, via Capacitor) and on the web.
 
+## The user journey
+
+```mermaid
+flowchart TD
+    A["First visit to the app"] --> B{"“Want a quick tour?”<br/>(asked once per device)"}
+    B -->|"Not now"| I["Small “i” button<br/>stays in the header"]
+    B -->|"Yes"| C["Step: spotlight + card<br/>explains one part of the screen"]
+    C --> D{"Navigation step?"}
+    D -->|"yes"| E["Animated finger taps for the user<br/>opens the menu / types the search"]
+    D -->|"no"| F["Next / Back / Esc<br/>keyboard and touch"]
+    E --> F
+    F -->|"more steps"| C
+    F -->|"done"| I
+    I -->|"tap “i” any time"| C
+```
+
+**The problem it solves:** many users of these apps are not tech-savvy (some are retirees). A wall of help text
+is skipped; a 30-second guided walk that *shows* where things are is not.
+
 | Phone — the tour types into the search for you | Desktop, dark theme | The finger opens a menu |
 |---|---|---|
 | ![](screenshots/darzhava-search.png) | ![](screenshots/darzhava-desktop-dark.png) | ![](screenshots/lotos-finger.png) |
